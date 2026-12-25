@@ -1,0 +1,6 @@
+id=onn_qms
+name=onn 4K Pro Quick Media Switching (beta)
+version=v0.2-beta
+versionCode=2
+author=kushmint
+description=Turns on Quick Media Switching (no black screen when the frame rate changes) if your TV supports it. Just install, reboot and play something. Does nothing on other TVs.
